@@ -16,3 +16,6 @@ dist/
 # Superpowers brainstorm artifacts
 .superpowers/
 .claude/
+
+project_management.md
+CLAUDE.local.md
